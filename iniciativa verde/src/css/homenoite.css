@@ -1,0 +1,608 @@
+/*----------------------------------------------
+Responsividade para tablets e celulares
+----------------------------------------------*/
+
+/* Para telas menores que 1024px (tablets) */
+@media (max-width: 1024px) {
+    h2 {
+        font-size: 5em;
+        padding-bottom: 8%;
+    }
+
+    h3 {
+        font-size: 2em;
+    }
+
+    p {
+        font-size: 1.2em;
+        margin-right: 10px;
+    }
+
+    .sectionNav nav a {
+        font-size: 1.2em;
+        margin: 0px 4px 4px 2px;
+    }
+
+    .beleza {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .beleza picture {
+        width: 100%;
+        height: 300px;
+    }
+
+    .queimada {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .queimada picture {
+        width: 100%;
+        height: 300px;
+    }
+
+    .apoie {
+        flex-direction: column;
+        padding: 30px 10px;
+    }
+
+    .card {
+        width: 90%;
+        min-height: auto;
+        margin: 0 auto;
+    }
+
+    .video {
+        height: auto;
+    }
+
+    #videoAnimais {
+        width: 95%;
+        height: 300px;
+    }
+}
+
+/* Para telas menores que 768px (celulares grandes) */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 3.5em;
+        padding-bottom: 10%;
+    }
+
+    h3 {
+        font-size: 1.8em;
+    }
+
+    p {
+        font-size: 1.1em;
+        margin-right: 5px;
+    }
+
+    .sectionNav nav a {
+        font-size: 1em;
+        margin: 0px 3px 3px 2px;
+    }
+
+    .beleza picture, .queimada picture {
+        height: 250px;
+    }
+
+    .butaoBeleza, .butaoQueimada, .butaoExtintos {
+        width: 120px;
+        height: 28px;
+        font-size: 16px;
+    }
+
+    .card button {
+        width: 80%;
+        height: 40px;
+        font-size: 1em;
+    }
+}
+
+/* Para telas menores que 480px (celulares pequenos) */
+@media (max-width: 480px) {
+    h2 {
+        font-size: 2.5em;
+        padding-bottom: 12%;
+    }
+
+    h3 {
+        font-size: 1.5em;
+    }
+
+    p {
+        font-size: 1em;
+        margin-right: 0;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .sectionNav nav a {
+        display: inline-block;
+        margin: 2px 4px;
+        font-size: 0.9em;
+    }
+
+    .beleza, .queimada {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .card {
+        width: 95%;
+        padding: 15px;
+        min-height: auto;
+    }
+
+    .video, #videoAnimais {
+        height: 200px;
+        width: 95%;
+    }
+}
+
+
+body {
+    height: 300vh;
+    background-color: #121212; 
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+html{
+  scroll-behavior: smooth;
+}
+/* Títulos */
+h3 {
+    color: #e0e0e0;
+    font-weight: 700;
+    text-shadow: 1px 1px rgba(0, 0, 0, 0.1);
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 1.3em;
+    margin-right: 20px;
+    text-align: justify;
+    line-height: 1.5em;
+    color: #e0e0e0;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(to right, #1b1b1b, #2c2c2c);
+    color: white;
+    text-shadow: 1px 1px rgba(0, 0, 0, 0.856), -1px -1px rgba(0, 0, 0, 0.76);
+    padding: 5px 0px 30px 0px;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 20px;
+    text-align:center;
+    font-size: 1.5em;
+}
+nav{
+    position: sticky;
+    padding: 2px 0px 8px 0px;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 20px;
+    color: white;
+    justify-content: right;
+    text-align: right;
+    
+    
+}
+nav>a{
+    position: relative;
+    text-align: center;
+    margin:0px 6px 4px 2px ;
+    color: rgb(255, 255, 255);
+    font-size: 1.5em; 
+    text-decoration: none;
+    transition: 0.5s;
+    
+    transition: transform 0.7s ease, color 0.3s ease;
+    display: inline-block;          
+    vertical-align: baseline;       
+}
+
+nav>a:hover{   
+    text-decoration: underline;
+    transform: translateY(-2px);    
+    
+    text-shadow: 1px 1px rgba(0, 0, 0, 0.26), -1px -21x rgba(0, 0, 0, 0.151);
+
+    
+}
+/* Seção inicial */
+section {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),url(../img/amazonianoite1.jpg) no-repeat center center;
+    background-size: cover;
+    height: 43em;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column; 
+}
+
+.sectionNav {
+    width: 100%;
+}
+
+.titulo {
+    flex: 1; 
+    display: flex;
+    justify-content: center;  
+    align-items: center;      
+}
+
+h2 {
+    text-align: center;
+    font-size: 7em;
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    font-weight: 700;
+    padding-bottom: 6%;
+}
+
+
+
+/*------------------------------------------------------------------------------------------------------*/
+
+/* Seção da beleza */
+.beleza {
+    background: linear-gradient(to right, #1b2c1b, #2a3c2a);
+    display: flex;
+    padding: 30px;
+    gap: 20px;
+    align-items: center;
+}
+.beleza > div > img {
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.butaoBeleza{
+    width: 140px;
+    height: 30px;
+
+    border: 0.2px solid black;
+    border-radius: 70px;
+    
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 100;
+    display: block;
+
+    margin: 20px 0px;
+    background: #2a3c2a; 
+    color: #e0e0e0;
+    transition: 0.4s;
+}
+.butaoBeleza:hover{
+    cursor: pointer;
+    background: #3a5c3a;
+    width: 143px;
+    height: 31px;
+    transition: 0.4s;  
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.637);
+}
+.beleza picture{
+    background: url(/src/img/amazoniaNoite3.jpg) no-repeat;
+    background-size: cover;
+    
+    width: 400%;
+    height: 500px;
+
+    transform: 0.5s;
+    border-radius: 5%;
+}
+.beleza picture:hover{
+    transform:scale(101%);
+
+}
+
+
+/*------------------------------------------------------------------------------------------------------*/
+
+
+/* Seção animais extintos */
+.animaisExtintos {
+    background: linear-gradient(to bottom, #0b3d0b, #1b5e1b); 
+    color: #e0e0e0;
+    padding: 40px 20px;
+    text-align: center;
+}
+.animaisExtintos h3 {
+    color: #81c784;
+}
+.video {
+   height: 550px;
+   width: 100%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+#videoAnimais {
+    width: 90%;
+    height: 90%;
+    border: 4px solid #ffffff;
+    border-radius: 10px;
+}
+.butaoExtintos{
+    width: 240px;
+    height: 50px;
+
+    border: 0.5px solid black;
+    border-radius: 70px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 100;
+    display: block;
+    margin: auto;
+    background: #1b5e1b;
+    color: #e0e0e0;
+}
+.butaoExtintos:hover{
+    width: 242px;
+    height: 52px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.637);
+    transition: 0.5s;
+
+    background: #2a7d2a;
+
+}
+
+/* Seção queimadas */
+.queimada {
+    background: linear-gradient(to right, #3c1f0b, #5c2a1b);
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 20px;
+}
+.queimada > div > img {
+    height: 390px;
+    width: 350px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.6);
+}
+.butaoQueimada{
+    width: 140px;
+    height: 30px;
+
+    border: 0.2px solid black;
+    border-radius: 70px;
+    
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 100;
+    display: block;
+
+    margin: 20px 0px;
+    background:#914a1b;
+    transition: 0.4s;
+}
+.butaoQueimada:hover{
+    cursor: pointer;
+    background:#b45c22;
+    transform: scale(1.1);
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.637);
+}
+.queimada picture{
+    background: url(/src/img/queimadaNoite.jpg) no-repeat center center;
+    background-size: cover;
+    width: 400%;
+    height: 500px;
+    border-radius: 2%;
+    box-shadow: 2px 2px solid rgba(0, 0, 0, 0.664);
+}
+
+
+
+/*------------------------------------------------------------------------------------------------------*/
+
+/* Seção Apoie */
+.apoie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+    background: linear-gradient(to right, #0f2b0f, #1b3c1b);;
+}
+
+.apoie-intro {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.apoie-intro h3 {
+    font-size: 2.5em;
+    color: #4caf70;
+}
+
+.apoie-intro p {
+    font-size: 1.3em;
+    color: #cccccc;
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    padding: 20px;
+    width: 280px;
+    min-height: 340px;
+    background-color: #1b3c1b; color: #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 6px 6px 25px rgba(0,0,0,0.25);
+}
+
+.card h4 {
+    font-size: 1.6em;
+    color: #52f15a;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.1em;
+    color: #ffffff;
+    flex-grow: 1;
+    margin-bottom: 15px;
+    text-shadow: black;
+}
+
+/* Botões dentro do Apoie */
+.card button {
+    width: 200px;
+    height: 45px;
+    margin: 0 auto;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    background: linear-gradient(to right, #2a3c2a, #1b5e1b); 
+    color: #e0e0e0;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card button:hover {
+    background: linear-gradient(to right, #43a047, #1b5e20);
+    transform: scale(1.05);
+    background: linear-gradient(to right, #4caf70, #1b5e1b);
+}
+.card button:hover {
+    background: linear-gradient(to right, #43a047, #1b5e20);
+    transform: scale(1.05);
+}
+.card.greenPeace {
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.288)),url(/src/img/greenPeace.jpg) no-repeat center;
+    background-size: cover;
+    
+}
+.card.fundoAmazonia{
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.288)),url(/src/img/fundoAmazonia1.jfif) no-repeat center;
+    background-size: cover;
+}
+.card.amazonConservation{
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.288)), url(/src/img/amazonConservation.jpg) no-repeat center center;
+    background-size: cover;
+}
+
+
+/*------------------------------------------------------------------------------------------------------*/
+
+
+/* Footer principal */
+footer {
+    background: linear-gradient(to right, #0b3d0b, #1b5e1b); 
+    color: #e0e0e0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 20px;
+    gap: 20px;
+}
+
+/* Colunas do footer */
+.footerText, .footerCol {
+    flex: 1 1 200px;
+    min-width: 200px;
+}
+
+/* Títulos */
+footer h5 {
+    color: #81c784;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* Links */
+footer a {
+    text-decoration: none;
+    color: #cccccc;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 1.2em;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #4caf70;
+}
+
+/* Parágrafo do sobre nós */
+footer p {
+    line-height: 1.5;
+    font-size: 1em;
+    color: #cccccc;
+}
+
+/* Direitos autorais */
+.direitos {
+    width: 100%;
+    display: flex; 
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(to right, #0b3d0b, #1b5e1b);
+    color: #e0e0e0;
+    padding: 10px 0;
+    font-size: 1em;
+}
+#voltarInicio{
+    background: rgb(2, 116, 36);
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    z-index: 1000;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 1px 1px rgba(0, 0, 0, 0.158), -1px -1px rgba(0, 0, 0, 0.349);
+    transition: transform 0.37s ease, background 0.3s ease, opacity 0.3s ease;
+    opacity: 0;         
+    pointer-events: none; 
+}
+#voltarInicio:hover{
+    background: rgb(3, 179, 55);
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+#modoNoturno{
+    background: rgb(1, 54, 17) url(/src/img/sol\ \(2\).png) no-repeat center center;
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+    z-index: 1000;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 1px 1px rgba(0, 0, 0, 0.158), -1px -1px rgba(0, 0, 0, 0.349);
+    transition: transform 0.37s ease, background 0.3s ease, opacity 0.3s ease;
+
+}
