@@ -1,8 +1,4 @@
-/*----------------------------------------------
-Responsividade para tablets e celulares
-----------------------------------------------*/
 
-/* Para telas menores que 1024px (tablets) */
 @media (max-width: 1024px) {
     h2 {
         font-size: 5em;
@@ -64,7 +60,7 @@ Responsividade para tablets e celulares
     }
 }
 
-/* Para telas menores que 768px (celulares grandes) */
+
 @media (max-width: 768px) {
     h2 {
         font-size: 3.5em;
@@ -102,7 +98,7 @@ Responsividade para tablets e celulares
     }
 }
 
-/* Para telas menores que 480px (celulares pequenos) */
+
 @media (max-width: 480px) {
     h2 {
         font-size: 2.5em;
@@ -606,3 +602,4 @@ footer p {
     transition: transform 0.37s ease, background 0.3s ease, opacity 0.3s ease;
 
 }
+
